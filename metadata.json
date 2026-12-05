@@ -1,0 +1,8 @@
+{
+  "name": "Lana KI SDK ",
+  "description": "Access Gemini models with the OpenAI SDK",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
